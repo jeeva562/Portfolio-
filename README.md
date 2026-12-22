@@ -1,4 +1,4 @@
-# Jeeva G
+# Main
 
 Personal portfolio featuring Temple Finder, NFC Tag Read/Write and Movie App.
 
